@@ -1,0 +1,18 @@
+I used the 10 tags,
+p
+h1
+h2
+h3
+h4
+h5
+h6
+img
+a
+I used the 5 CSS properties
+font-size
+opacity
+white-space
+text-align
+color
+I chose to use bootstrap to make a carousel and to showcase a puzzle.
+I used java for many things like configuring buttons and inputs and feedback pages and response to those button clicks and inputs and some more!

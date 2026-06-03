@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <link href="styles.css" rel="stylesheet">
+        <title>Fun puzzle!</title>
+        <script src="mainScript.js" defer></script>
+    </head>
+    <body>
+        <header>
+            Here is the original link to my homepage! <a href='index.html'>Homepage link!</a>
+        </header>
+        <h1>
+            Welcome! This will include 1 pretty challenging puzzle
+            where you will need to use your brain to find the first move,
+            with chess notation, the refutation will follow
+        </h1>
+        <img alt="puzzle failed to load sorry!" src="Screenshot 2026-05-20 195309.png">
+        <h2>
+            White to move and win the game, mate in 3
+        </h2>
+        <input id='input-puzzle' type='text' placeholder='Type your input here!'>
+        <button id="submit-puzzle">Check Answer</button>
+        <p id="feedback-puzzle"></p>
+        <h3 id="semi-title-2">Refutation after move 1</h3>
+        <button id="refutation-puzzle">Want full refutation?</button>
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="true">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                <img src="Screenshot 2026-05-20 211053.png" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                <img src="Screenshot 2026-05-20 211106.png" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                <img src="Screenshot 2026-05-20 211115.png" class="d-block w-100" alt="...">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <footer id='explanation-puzzle'>
+            After knight takes rook, the rest is history! Hint: THE QUEEN!!!
+            Firstly, the idea with the first move Rc4 is that you are targeting the b4 square with your queen,
+            that can deliver checkmate with your pawn.
+            You do rook check to then make a blockade from the black queen to take back your queen if it ever goes to b4.
+            If the queen takes, then you take back with rook and the knight or pawn takes back.
+            Then, in turn allows the queen to checkmate on b4. Same things happen if knight or pawn takes first.
+            But if the king moves, the queen or rook can move up and checkmate in 1, (Qb4), (Rc5)
+
+        </footer>
+    </body>
+</html>

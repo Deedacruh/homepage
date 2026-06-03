@@ -1,0 +1,182 @@
+body {
+    text-align: center;
+    white-space: pre-line;
+    font-style: italic;
+}
+header {
+    font-size: 300%;
+}
+#contents {
+
+    font-size: 150%;
+    position: relative;
+    bottom: 20px;
+}
+#abouts {
+
+    position: relative;
+    bottom: 25px;
+    font-size: 120%;
+}
+.semi-title {
+    color: green;
+}
+#revealed-entity {
+    opacity: 0;
+}
+#altered-entity {
+    font-size: 125%
+}
+#resize-semi-title {
+    font-size: 300%;
+    position: relative;
+    bottom: 100px;
+}
+#puzzle-link {
+    position: relative;
+    bottom: 50px;
+    font-size: 250%;
+}
+#input-puzzle {
+    font-size: 225%;
+}
+#submit-puzzle {
+    font-size: 200%;
+    position: relative;
+    bottom: -25px;
+}
+#feedback-puzzle {
+    position: relative;
+    bottom: -50px;
+    font-size: 200%
+}
+#carouselExampleIndicators {
+    opacity: 0;
+    width: 80%;
+    max-width: 800px;
+    margin: auto;
+}
+#semi-title-2 {
+    font-size: 300%
+}
+#explanation-puzzle {
+    font-size: 200%;
+    opacity: 0;
+}
+#introductory-example {
+    color: CadetBlue;
+    font-size: 200%
+}
+.disclaimer {
+    color: red;
+    font-size: 300%;
+}
+.size-change {
+    font-size: 150%;
+}
+#text {
+    font-size: 125%;
+}
+#link {
+    font-size: 200%;
+}
+#japan-prompt {
+    font-size: 200%;
+}
+.japan-text {
+    font-size: 125%;
+}
+#japan-input-1 {
+    font-size: 225%;
+}
+#japan-submit-1 {
+    font-size: 150%;
+}
+#japan-feedback-1 {
+    font-size: 150%;
+}
+#japan-hint-1 {
+    font-size: 150%;
+    position: relative;
+    bottom: -25px;
+}
+#japan-explanation-1 {
+    opacity: 0;
+    font-size: 150%;
+}
+#japan-button-array {
+    font-size: 150%;
+    white-space: normal;
+}
+#japan-multi-feedback-1 {
+    font-size: 150%;
+}
+#japan-hint-2 {
+    font-size: 150%;
+    position: relative;
+    bottom: -25px;
+}
+#japan-explanation-2 {
+    opacity: 0;
+    font-size: 150%;
+}
+#japan-submit-2 {
+    font-size: 150%;
+}
+#japan-input-2 {
+    font-size: 225%;
+}
+#japan-feedback-2 {
+    font-size: 150%;
+}
+#japan-multi-feedback-2 {
+    font-size: 150%;
+}
+#ado-link {
+    font-size: 150%;
+}
+#button-array {
+    white-space: normal;
+    font-size: 200%;
+}
+#hint-button-hana {
+    font-size: 200%;
+}
+#hint-reveal-hana {
+    opacity: 0;
+    font-size: 150%;
+}
+#question-hana {
+    font-size: 300%;
+}
+#input-1-hana {
+    font-size: 200%;
+}
+#submit-1-hana {
+    font-size: 200%;
+}
+#hana-feedback-2 {
+    font-size: 200%;
+}
+#hana-feedback-1 {
+    font-size: 200%;
+}
+#input-2-hana {
+    font-size: 300%;
+}
+#submit-2-hana {
+    font-size: 200%;
+}
+#hana-feedback-3 {
+    font-size: 200%;
+}
+#hint-button-hana-2 {
+    font-size: 200%;
+}
+#hint-reveal-hana-2 {
+    font-size: 150%;
+    opacity: 0;
+}
+#footer {
+    font-size: 300%;
+}

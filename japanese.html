@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <link href="styles.css" rel="stylesheet">
+        <title>Japanese quiz!</title>
+    </head>
+    <body>
+        <header>
+            Here is the original link to my homepage! <a href='index.html'>Homepage link!</a>
+        </header>
+        <h1>
+            Welcome! This will be composed of 2 questions from songs with some hints and more!
+        </h1>
+        <p id="japan-prompt">
+            Question 1! What is the Romaji translation of this lyric!
+            SONG NAME: Burning Flower
+            ARTIST: HANA
+        </p>
+        <img src="Screenshot 2026-05-21 223701.png" alt="image failed to load, oops!">
+        <p class="japan-text">
+            We working めっちゃマジ
+            We trying 毎日
+
+            What is 毎日 in Romaji?
+        </p>
+        <button id="japan-hint-1">Hint?</button>
+        <p id='japan-explanation-1'>
+            The furigana for this word is
+            まいにち
+        </p>
+        <input id='japan-input-1' type='text' placeholder='Type your Romaji here!'>
+        <button id="japan-submit-1">Check Answer</button>
+        <p id='japan-feedback-1'>
+
+        </p>
+        <h2 id="japan-translation-1">
+            English translation? Try to use i+1 to help you with this one!
+        </h2>
+        <p id="japan-button-array">
+            <button class="incorrect-1 japan-multiple-choice-answer-1">sometimes</button>
+            <button class="correct-1 japan-multiple-choice-answer-1">every day</button>
+            <button class="incorrect-1 japan-multiple-choice-answer-1">never</button>
+            <button class="incorrect-1 japan-multiple-choice-answer-1">antidisestablishmentarianism</button>
+        </p>
+        <p id="japan-multi-feedback-1">
+
+        </p>
+        <p id="japan-prompt">
+            Question 2! Same kind of thing but a bit harder!
+            SONG NAME: Hanabi, 花火
+            ARTIST: the peggies
+        </p>
+        <img src="Screenshot 2026-05-21 233921.png" alt="image failed to load, oops!">
+        <p class="japan-text">
+            夏の日
+            夢見た2人はもういない
+            あの坂道で見た花火のように　ずっと…
+
+            What is 夢 in Romaji?
+        </p>
+        <button id="japan-hint-2">Hint?</button>
+        <p id='japan-explanation-2'>
+            The furigana for this word is
+            ゆめ
+        </p>
+        <input id='japan-input-2' type='text' placeholder='Type your Romaji here!'>
+        <button id="japan-submit-2">Check Answer</button>
+        <p id='japan-feedback-2'>
+
+        </p>
+        <h2 id="japan-translation-2">
+            English translation? This one is going to be hard!
+        </h2>
+        <p id="japan-button-array">
+            <button class="incorrect-2 japan-multiple-choice-answer-2">sleep</button>
+            <button class="incorrect-2 japan-multiple-choice-answer-2">night</button>
+            <button class="correct-2 japan-multiple-choice-answer-2">dream</button>
+            <button class="incorrect-2 japan-multiple-choice-answer-2">water</button>
+        </p>
+        <p id="japan-multi-feedback-2">
+
+        </p>
+    </body>
+    <script src="mainScript.js" defer></script>
+</html>
